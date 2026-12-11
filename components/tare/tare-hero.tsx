@@ -3,7 +3,7 @@
 import React from "react";
 import { ArrowDown, Shield, Database, Lock, EyeOff } from "lucide-react";
 import TareDeviceFrame from "./tare-device-frame";
-import TareStoreButtons from "./tare-store-buttons";
+import TareReleaseStatus from "./tare-release-status";
 import styles from "./tare.module.css";
 
 export default function TareHero() {
@@ -55,12 +55,9 @@ export default function TareHero() {
             </a>
           </div>
 
-          {/* Download on Stores */}
-          <div className="pt-3 flex flex-col items-center gap-2.5">
-            <span className="text-[11px] font-mono uppercase tracking-wider text-neutral-500">
-              Download application
-            </span>
-            <TareStoreButtons />
+          {/* Release Availability & Test Access */}
+          <div className="pt-3 flex flex-col items-center">
+            <TareReleaseStatus />
           </div>
 
           {/* Four Core Trust Indicators */}

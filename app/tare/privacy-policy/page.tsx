@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import TareNav from "@/components/tare/tare-nav";
 import TareFooter from "@/components/tare/tare-footer";
-import TareStoreButtons from "@/components/tare/tare-store-buttons";
+import TareReleaseStatus from "@/components/tare/tare-release-status";
 import { 
   ShieldCheck, 
   ArrowLeft, 
@@ -378,15 +378,15 @@ export default function TarePrivacyPolicyPage() {
 
           </div>
 
-          {/* Download & Closing CTAs */}
+          {/* Release Status & Closing CTAs */}
           <div className="mt-20 pt-12 border-t border-white/10 flex flex-col items-center text-center space-y-6">
             <h3 className="text-2xl font-semibold text-neutral-200">
-              Experience Private Personal Finance
+              Private Personal Finance, Built Local-First
             </h3>
             <p className="text-xs font-mono text-neutral-400 max-w-md">
-              Download Tare on your phone and take complete control of your financial records.
+              Public release is coming soon. Want to try a test version before launch? Reach out directly.
             </p>
-            <TareStoreButtons />
+            <TareReleaseStatus />
 
             <div className="pt-4">
               <Link

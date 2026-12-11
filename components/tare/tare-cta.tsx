@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowRight, ShieldCheck } from "lucide-react";
-import TareStoreButtons from "./tare-store-buttons";
+import TareReleaseStatus from "./tare-release-status";
 
 export default function TareCta() {
   return (
@@ -28,12 +28,9 @@ export default function TareCta() {
           A clearer picture of your money, without handing your financial life to another online service.
         </p>
 
-        {/* Store Download Buttons */}
-        <div className="pt-2 flex flex-col items-center gap-3">
-          <span className="text-[11px] font-mono uppercase tracking-wider text-neutral-400">
-            Get Tare for your mobile device
-          </span>
-          <TareStoreButtons />
+        {/* Release Availability & Test Access */}
+        <div className="pt-2 flex flex-col items-center">
+          <TareReleaseStatus />
         </div>
 
         {/* Action Buttons */}
